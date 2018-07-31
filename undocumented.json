@@ -1,0 +1,75 @@
+{
+  "warnings": [
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/FactoryConfiguration.swift",
+      "line": null,
+      "symbol": "FactoryConfiguration",
+      "symbol_kind": "source.lang.swift.decl.extension",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/FactoryConfiguration.swift",
+      "line": 11,
+      "symbol": "FactoryConfiguration",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/FactoryConfiguration.swift",
+      "line": 12,
+      "symbol": "FactoryConfiguration.loggingLevel",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/FactoryConfiguration.swift",
+      "line": 13,
+      "symbol": "FactoryConfiguration.factoryDelegate",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/FactoryConfiguration.swift",
+      "line": 17,
+      "symbol": "FactoryConfiguration.factoryDelegate",
+      "symbol_kind": "source.lang.swift.decl.var.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/LogFormatter.swift",
+      "line": 16,
+      "symbol": "LogFormatter.init(for:with:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/LoggerFactoryDelegate.swift",
+      "line": 11,
+      "symbol": "LoggerFactoryDelegate",
+      "symbol_kind": "source.lang.swift.decl.protocol",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/LoggerFactoryDelegate.swift",
+      "line": 12,
+      "symbol": "LoggerFactoryDelegate.createLogger(describing:with:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/LoggerProtocol.swift",
+      "line": 63,
+      "symbol": "Logger.init(describingClass:atLevel:)",
+      "symbol_kind": "source.lang.swift.decl.function.method.instance",
+      "warning": "undocumented"
+    },
+    {
+      "file": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger/LostLogger/Core/LoggerProtocol.swift",
+      "line": 123,
+      "symbol": "LogLevel.globalLevel",
+      "symbol_kind": "source.lang.swift.decl.var.static",
+      "warning": "undocumented"
+    }
+  ],
+  "source_directory": "/Users/faller.matthew/Documents/RBC/rf20-ios/lost-logger"
+}
